@@ -1,0 +1,259 @@
+html {
+    font-family: 'Noto Sans SC', sans-serif; /* 使用 Noto Sans SC 字体 */
+}
+
+
+
+/*主要内容容器样式 - 用于居中显示页面主要内容*/
+.content {
+    width: 100%; /* 占满父容器宽度 */
+    display: flex; /* 使用弹性布局 */
+    justify-content: center; /* 水平居中 */
+    margin-top: 50px; /* 上边距50像素 */
+}
+
+/* 主容器样式 - 卡片式设计 */
+.container {
+    width: 360px; /* 固定宽度 */
+    background-color: #F8F5EC; /* 米黄色背景 */
+    border-radius: 30px; /* 圆角边框 */
+}
+
+
+
+
+
+/* 小标题样式 - 一级 */
+.small_heading {
+    margin: 0; /* 清除默认外边距 */
+    font-size: 24px; /* 字体大小 */
+    font-weight: bold; /* 加粗 */
+    color:#32231B; /* 深色文字 */
+}
+
+/* 小标题样式 - 二级 */
+.small_heading_2 {
+    margin: 0; /* 清除默认外边距 */
+    font-size: 18px; /* 字体大小 */
+    color: #32231B; /* 深色文字 */
+    font-weight: 600; /* 半粗 */
+}
+
+/* 正文文本样式 */
+.running_text {
+    margin: 0; /* 清除默认外边距 */
+    font-size: 14px; /* 字体大小 */
+    color: #6B5448; /* 深灰色文字 */
+}
+
+/*药物图片样式*/
+.medicine_img {
+    width: 70px; /* 固定宽度 */
+    height: 70px; /* 固定高度 */
+    border-radius: 70px; /* 圆形边框 */
+    border:#F7D677 5px solid; /* 米黄色边框 应该是用量条的*/
+    object-fit: cover; /* 保持图片比例填充容器 */
+    margin: 8px 16px; /* 上下外边距10px，左右外边距16px */
+}
+
+/* 标签样式 */
+.tag {
+    margin: 0; /* 清除默认外边距 */
+    font-size: 14px; /* 字体大小 */
+    line-height: 14px; /* 设置与字体大小一致 */
+    color: #32231B; /* 深灰色文字 */
+    background-color: #EBE1C7; /* 米黄色背景 */
+    border-radius: 30px; /* 圆形边框 */
+    padding: 5px 10px; /* 内边距 */
+    margin-right: 16px; /* 右侧外边距 */
+    margin-top: 8px; /* 上侧外边距 */
+    width: fit-content; /* 根据内容宽度自适应 */
+    text-align: center; /* 文本居中 */
+}
+
+/* 按钮样式 */
+.btn_1 {
+    display: block; /* 使按钮成为块级元素 */
+    padding: 20px; /* 内边距 */
+    background-color: #9CB082; /* 浅绿色背景 */
+    border-radius: 40px; /* 圆角边框 */
+    fill: #FFFFFF; /* 白色图标，fill只对嵌入的svg元素有效 */
+    width: 40px; /* 设置图标宽度 */
+    height: 40px; /* 设置图标高度 */
+}
+
+.btn_2 {
+    display: block; /* 使按钮成为块级元素 */
+    padding: 5px 10px; /* 内边距 */
+    background-color: #FFFFFF; /* 白色背景 */
+    color: #9CB082; /* 浅绿色文字 */
+    border: 2px solid #9CB082; /* 浅绿色边框 */
+    border-radius: 30px; /* 圆角边框 */
+    font-size: 16px; /* 字体大小 */
+    line-height: 16px; /* 设置与字体大小一致 */
+    text-align: center; /* 水平居中 */
+    margin-right: 16px; /* 右侧外边距 */
+    margin-top: 8px; /* 上侧外边距 */
+}
+
+.btn_3 {
+    display: flex;
+    padding: 30px 10px; /* 内边距 */
+    align-items: center; /* 垂直居中 */
+    justify-content: center; /* 水平居中 */
+    background-color: #EBE1C7; /* 米黄色背景 */
+    border-radius: 0px 30px 30px 0px; /* 圆角边框 */
+    fill: #32231B; /* 图标颜色 */
+    width: 40px; /* 设置图标宽度 */
+    height: 40px; /* 设置图标高度 */
+}
+
+.btn_4 {
+    width: 35px; /* 设置图标宽度 */
+    height: 35px; /* 设置图标高度 */
+    border-radius: 35px; /* 圆形边框 */
+    margin-right: 16px; /* 右侧外边距 */
+}
+
+
+/* reminder按钮悬停效果 */
+.btn_1:hover {
+    background-color: #697D4F; /* 点击时背景变为深绿色 */
+    cursor: pointer; /* 鼠标悬停时显示手型 */
+}
+
+/* reminder按钮禁用状态 */
+.btn_1.disabled {
+    background-color: #CED8C0; /* 禁用时背景变为浅绿色 */
+    cursor: not-allowed; /* 鼠标悬停时显示禁止光标 */
+}
+
+/* 按钮悬停效果 */
+.btn_2:hover {
+    background-color: #9CB082; /* 悬停时背景变为浅绿色 */
+    color: #FFFFFF; /* 悬停时文字变为白色 */
+    cursor: pointer; /* 鼠标悬停时显示手型光标 */
+}
+
+/* 按钮悬停效果 - 第二种按钮 */
+.btn_3:hover {
+    background-color: #9CB082; /* 悬停时背景变为浅绿色 */
+    color: #FFFFFF; /* 悬停时文字变为白色 */
+    cursor: pointer; /* 鼠标悬停时显示手型光标 */
+}
+
+.btn_4:hover {
+    cursor: pointer; /* 鼠标悬停时显示手型光标 */
+}
+
+
+
+
+
+
+/* 上部区域样式 */
+.up {
+    background-color: #F8F5EC; /* 米黄色背景 */
+    padding: 16px 20px; /* 内边距 */
+    border-radius: 30px; /* 圆角边框 */
+    display: flex; /* 使用弹性布局 */
+    justify-content: space-between; /* 两端对齐 */
+    align-items: center; /* 垂直居中 */
+}
+
+/*按钮布局*/
+.up_right_buttons {
+    display: flex; /* 使用弹性布局 */
+    align-items: center; /* 垂直居中 */
+}
+
+/*下层部分样式*/
+.down {
+    background-color: #F8F5EC; /* 米黄色背景 */
+    padding: 0px 16px; /* 内边距 */
+    border-radius: 30px; /* 圆角边框 */
+    justify-content: center; /* 水平居中 */
+    align-items: center; /* 垂直居中 */
+}
+
+/*药物卡片样式*/
+.medicine {
+    background-color: #FFFFFF; /* 白色背景 */
+    margin-bottom: 16px; /* 下边距 */
+    border-radius: 30px; /* 圆角边框 */
+    display: flex; /* 使用弹性布局 */
+    flex-direction: row; /* 水平排列 */
+    align-items: space-between; /* 水平居中 */
+    align-items: center; /* 垂直居中 */
+    justify-content: space-between; /* 两端对齐 */
+}
+
+/*药物信息布局*/
+.medicine_center {
+    display: flex; /* 使用弹性布局 */
+    align-items: left; /*向左对齐*/
+    flex-direction: column; /* 垂直排列 */
+    justify-content: center; /* 垂直居中 */
+}
+
+.medicine_center_text {
+    display: flex; /* 使用弹性布局 */
+    flex-direction: column; /* 垂直排列 */
+    justify-content: center; /* 垂直居中 */
+    align-items: left; /*向左对齐*/
+    width: 100%; /* 占满父容器宽度 */
+}
+
+.medicine_center_info_2 {
+    display: flex; /* 使用弹性布局 */
+    flex-direction: row; /* 水平排列 */
+    justify-content: center; /* 垂直居中 */
+    align-items: left; /*向左对齐*/
+    width: 100%; /* 占满父容器宽度 */
+}
+
+/*药物标签布局*/
+.medicine_center_tags {
+    display: flex; /* 使用弹性布局 */
+    justify-content: left; /* 左对齐 */
+    align-items: center; /* 垂直居中 */
+    margin-bottom: 8px; /* 下边距 */
+}
+
+
+/*下部区域定位方式*/
+.down {
+    display:none; /* 默认隐藏下部区域 */
+    transition: all 0.3s ease; /* 添加过渡效果 */
+    position: relative; /* 添加这行以使overlay相对于down定位 */
+}
+
+
+
+/*覆盖层样式*/
+.overlay { 
+    background-color: #FFFFFF; /* 白色背景 */
+    padding: 24px 16px 24px 16px; /* 内边距 */
+    border-radius: 30px; /* 圆角边框 */
+    position: absolute; /* 绝对定位 */
+    top: 116px;
+    left: 16px;
+    right: 16px; 
+    z-index: 10; /* 确保覆盖层在最上层 */
+    display: none; /* 默认隐藏覆盖层 */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*覆盖层内容布局*/
+.overlay_content {
+    display: flex; /* 使用弹性布局 */
+    flex-direction: row; /* 水平排列 */
+    justify-content: space-between; /* 垂直居中 */
+}
+
+/*激活时显示*/
+.overlay.active {
+    display: flex; /* 显示覆盖层 */
+}
