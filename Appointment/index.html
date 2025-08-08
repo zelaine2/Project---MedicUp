@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <!-- 文档基础设置 -->
+    <meta charset="UTF-8"> <!-- 设置字符编码为UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 响应式视口设置 -->
+    <title>Code Demo</title> <!-- 页面标题 -->
+    <!-- 引入CSS样式表 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 主要内容容器 -->
+    <div class="content">
+        <!-- 最外层包裹容器 -->
+        <div class="container">
+            <!-- 卡片上层部分 -->
+            <div class="up">
+                <!-- 上层的上层部分 -->
+                <div class="up_upper">
+                    <!-- 头像 -->
+                    <img class="headImg" src="/Assets/ProfilePic.png" alt="Dr. Warner头像">
+
+                    <!-- 右侧内容区域 -->
+                    <div class="up_upper_right">
+                        <!-- 右侧信息区域 -->
+                        <div class="up_upper_right_info">
+                            <!-- 右侧文字信息 -->
+                            <div class="up_upper_right_text">
+                                <h3 class="small_heading">Dr. Warner</h3> <!-- 医生姓名 -->
+                                <p class="running_text">Cardiologist</p> <!-- 医生职业 -->
+                                <p class="running_text">5+ years experience</p> <!-- 工作经验 -->
+                            </div>
+                            <!-- 收藏按钮 -->
+                            <div class="up_upper_right_like">
+                                <img class="like" src="/Assets/heart-line.png" alt="收藏按钮">
+                            </div>
+                        </div>
+                        <!-- 标签区域 -->
+                        <div class="up_upper_right_tags">
+                            <p class="tag">Cardio-Oncology</p> <!-- 专业标签1 -->
+                            <p class="tag">EP</p> <!-- 专业标签2 -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 上层的下层部分 -->
+                <div class="up_lower">
+                    <!-- 日期选择区域 -->
+                    <div class="up_lower_date">
+                        <h3 class="small_heading">Available Day</h3> <!-- 可用日期标题 -->
+                        <!-- 月份切换器 -->
+                        <div class="datePicker">
+                            <img class="toogle" src="/Assets/left.png" alt="上个月"> <!-- 向左切换按钮 -->
+                            <p class="running_text">July 2025</p> <!-- 当前月份显示 -->
+                            <img class="toogle" src="/Assets/right.png" alt="下个月"> <!-- 向右切换按钮 -->
+                        </div>
+                    </div>
+
+                    <!-- 日历区域 -->
+                    <div class="up_lower_calender">
+                        <!-- 周一 -->
+                        <div class="calender_item">
+                            <p class="running_text">Mon</p> <!-- 星期显示 -->
+                            <p class="calender_item_picker">01</p> <!-- 日期 -->
+                        </div>
+                        <!-- 周二 -->
+                        <div class="calender_item">
+                            <p class="running_text">Tue</p>
+                            <p class="calender_item_picker">02</p>
+                        </div>
+                        <!-- 周三 -->
+                        <div class="calender_item">
+                            <p class="running_text">Wed</p>
+                            <p class="calender_item_picker">03</p>
+                        </div>
+                        <!-- 周四 -->
+                        <div class="calender_item">
+                            <p class="running_text">Thu</p>
+                            <p class="calender_item_picker">04</p>
+                        </div>
+                        <!-- 周五 -->
+                        <div class="calender_item">
+                            <p class="running_text">Fri</p>
+                            <p class="calender_item_picker">05</p>
+                        </div>
+                        <!-- 周六 -->
+                        <div class="calender_item">
+                            <p class="running_text">Sat</p>
+                            <p class="calender_item_picker">06</p>
+                        </div>
+                        <!-- 周日 -->
+                        <div class="calender_item">
+                            <p class="running_text">Sun</p>
+                            <p class="calender_item_picker">07</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 卡片下层部分 -->
+            <div class="down">
+                <div class="down_heading">
+                    <h3 class="small_heading_2">Showing Available Time Only</h3> <!-- 可用时间标题 -->
+
+                    <!-- 时间标签区域 -->
+                    <div class="down_tag_wrapper">
+                        <p class="tag_2">12:30 AM</p> <!-- 可选时间1 -->
+                        <p class="tag_2">13:30 AM</p> <!-- 可选时间2 -->
+                        <p class="tag_2">14:30 AM</p> <!-- 可选时间3 -->
+                        <p class="tag_2">15:30 AM</p> <!-- 可选时间4 -->
+                        <p class="tag_2">16:30 AM</p> <!-- 可选时间5 -->
+                        <p class="tag_2">17:30 AM</p> <!-- 可选时间6 -->
+                    </div>
+
+                    <!-- 预约按钮 -->
+                    <div class="btn">Appointment</div>
+                </div>
+                <div class="overlay"> <!-- 覆盖层 -->
+                    <h3 class="small_heading">Do you need volunteer help?</h3>
+                    <div class="down_tag_wrapper">
+                        <p class="tag_2">Yes</p>
+                        <p class="tag_2">No</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入JavaScript文件 -->
+    <script src="main.js"></script>
+</body>
+
+</html>
